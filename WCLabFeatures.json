@@ -1,0 +1,175 @@
+{
+  "timestamp": 1796546711,
+  "categories": [
+    {
+      "id": "visual",
+      "title": "界面与视觉",
+      "symbol": "sparkles"
+    },
+    {
+      "id": "chat",
+      "title": "聊天体验",
+      "symbol": "bubble.left.and.bubble.right"
+    },
+    {
+      "id": "moments",
+      "title": "朋友圈",
+      "symbol": "camera.aperture"
+    },
+    {
+      "id": "utility",
+      "title": "实用功能",
+      "symbol": "wrench.and.screwdriver"
+    }
+  ],
+  "features": [
+    {
+      "id": "clicfg_ios26_redesign_enabled",
+      "title": "液态玻璃界面",
+      "desc": "在非 iPhone Duo 机型上启用微信 8.0.81 液态玻璃界面设计。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_ios26_redesign_enabled",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_main_frame_menu_search_entry",
+      "title": "首页右上角搜索",
+      "desc": "首页顶部搜索框滑出后，在右上角加号旁显示搜索入口（8.0.71+）。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_main_frame_menu_search_entry",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_main_session_aggregation_enable",
+      "title": "双击未读视图",
+      "desc": "双击底部「微信」标签打开未读消息聚合视图。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_main_session_aggregation_enable",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_apns_content_new_setting_ui",
+      "title": "通知显示头像",
+      "desc": "启用系统通知设置中的头像显示选项。",
+      "category": "visual",
+      "keys": [
+        {
+          "key": "clicfg_apns_content_new_setting_ui",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_chat_album_pagesheet_mode",
+      "title": "聊天窗半屏相册",
+      "desc": "聊天窗口点击相册时，以半屏 Sheet 方式展开相册选择器。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_chat_album_pagesheet_mode",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_multimsg_copy_open_type",
+      "title": "新版多选复制",
+      "desc": "启用微信新版消息多选复制（8.0.71+，复制后使用微信自带粘贴发送）。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_multimsg_copy_open_type",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_msg_media_group_enabled",
+      "title": "图片堆叠合并",
+      "desc": "连续发送的多张图片折叠为堆叠卡片展示。",
+      "category": "chat",
+      "keys": [
+        {
+          "key": "clicfg_msg_media_group_enabled",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "id": "moments_flutter_user_page",
+      "title": "朋友圈个人页改版",
+      "desc": "新版 Flutter 个人页：年/月/日分栏与相册入口，「我 → 朋友圈」走新版入口。",
+      "category": "moments",
+      "keys": [
+        {
+          "key": "clicfg_moments_flutter_user_page",
+          "value": "1"
+        },
+        {
+          "key": "clicfg_moments_jump_to_self_page",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_voip_ignore_ability_enhancement",
+      "title": "1小时内隐藏来电",
+      "desc": "来电铃声页新增「1 小时内隐藏他的来电」选项（8.0.72+）。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_voip_ignore_ability_enhancement",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_ting_single_audio_auto_play",
+      "title": "连续朗读",
+      "desc": "启用旧版「从当前听」连续朗读能力。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_ting_single_audio_auto_play",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_quick_edit_contact_remark_switch",
+      "title": "个人主页快速备注",
+      "desc": "联系人个人主页右上角新增快速编辑备注入口。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_quick_edit_contact_remark_switch",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "clicfg_inviter_user_all_member_can_see",
+      "title": "群成员进群方式可见",
+      "desc": "非群主与管理员也可在群成员资料中查看邀请人或扫码进群方式。",
+      "category": "utility",
+      "keys": [
+        {
+          "key": "clicfg_inviter_user_all_member_can_see",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}

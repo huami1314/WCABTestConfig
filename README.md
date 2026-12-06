@@ -13,3 +13,15 @@ WeChat ABTest 灰度配置文件。
 ```
 https://github.com/huami1314/WCABTestConfig/releases/latest/download/ABTestConfig.json
 ```
+
+## WCLab 功能清单
+
+`WCLabFeatures.json` 是 WCLab「精选实验」的清单，App 每次启动自动同步：
+
+```
+https://github.com/huami1314/WCABTestConfig/releases/latest/download/WCLabFeatures.json
+```
+
+- `categories`：分类，`id` / `title` / `symbol`（SF Symbols 名）
+- `features`：功能，`category` 填分类 `id`；`keys` 是这个功能要写的全部键，开关时整组写入、整组还原
+- 只写清单里列出的键，不碰其它实验
